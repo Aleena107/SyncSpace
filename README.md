@@ -12,8 +12,6 @@ SyncSpace is a web-based chat application built using Django and Socket.IO. It i
 - **System Messages:** Display notifications when users join or leave a room.
 - **Responsive UI:** Login and registration pages designed for desktop and mobile screens.
 
-> Note: Real-time messaging is currently under development and requires the Socket.IO ASGI server setup to work correctly.
-
 ## Tech Stack
 
 | Technology | Purpose |
