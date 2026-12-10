@@ -1,0 +1,61 @@
+
+{% extends "base.html" %}
+
+{% block content %}
+<div class="auth-page">
+
+    <div class="auth-side">
+        <div class="auth-side-logo">SyncSpace.</div>
+
+        <div class="auth-side-content">
+            <h1>Your conversations start here.</h1>
+            <p>
+                Create your account and become part of a space
+                where communication is simple, instant, and seamless.
+            </p>
+        </div>
+
+        <div class="auth-side-footer">
+            © 2026 SyncSpace. Connect and communicate.
+        </div>
+    </div>
+
+    <div class="auth-main">
+        <div class="auth-card">
+
+            <div class="auth-header">
+                <div class="auth-logo">S</div>
+                <h1>Create Account</h1>
+                <p>Join SyncSpace and start connecting</p>
+            </div>
+
+            <div class="auth-body">
+                <form method="POST" class="auth-form">
+                    {% csrf_token %}
+
+                    {% if form.non_field_errors %}
+                        <div class="auth-errors">
+                            {{ form.non_field_errors }}
+                        </div>
+                    {% endif %}
+
+                    {{ form.as_p }}
+
+                    <button type="submit" class="auth-button">
+                        Create Account
+                    </button>
+                </form>
+
+                <div class="auth-divider"></div>
+
+                <div class="auth-footer">
+                    Already have an account?
+                    <a href="{% url 'login' %}">Sign In</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+{% endblock %}
